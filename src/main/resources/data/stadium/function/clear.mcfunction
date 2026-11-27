@@ -1,0 +1,11 @@
+fill ~-58 ~0 ~-47 ~58 ~30 ~-39 minecraft:air
+fill ~-58 ~0 ~-38 ~58 ~30 ~-30 minecraft:air
+fill ~-58 ~0 ~-29 ~58 ~30 ~-21 minecraft:air
+fill ~-58 ~0 ~-20 ~58 ~30 ~-12 minecraft:air
+fill ~-58 ~0 ~-11 ~58 ~30 ~-3 minecraft:air
+fill ~-58 ~0 ~-2 ~58 ~30 ~6 minecraft:air
+fill ~-58 ~0 ~7 ~58 ~30 ~15 minecraft:air
+fill ~-58 ~0 ~16 ~58 ~30 ~24 minecraft:air
+fill ~-58 ~0 ~25 ~58 ~30 ~33 minecraft:air
+fill ~-58 ~0 ~34 ~58 ~30 ~42 minecraft:air
+fill ~-58 ~0 ~43 ~58 ~30 ~47 minecraft:air

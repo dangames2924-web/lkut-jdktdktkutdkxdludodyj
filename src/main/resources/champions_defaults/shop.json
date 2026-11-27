@@ -1,0 +1,333 @@
+{
+ "i_poke_ball": {
+  "type": "item",
+  "item": "cobblemon:poke_ball",
+  "count": 10,
+  "cost": 100,
+  "label": "Poké Ball x10"
+ },
+ "i_great_ball": {
+  "type": "item",
+  "item": "cobblemon:great_ball",
+  "count": 10,
+  "cost": 250,
+  "label": "Great Ball x10"
+ },
+ "i_ultra_ball": {
+  "type": "item",
+  "item": "cobblemon:ultra_ball",
+  "count": 10,
+  "cost": 500,
+  "label": "Ultra Ball x10"
+ },
+ "i_master_ball": {
+  "type": "item",
+  "item": "cobblemon:master_ball",
+  "count": 1,
+  "cost": 3000,
+  "label": "Master Ball"
+ },
+ "i_potion": {
+  "type": "item",
+  "item": "cobblemon:potion",
+  "count": 5,
+  "cost": 100,
+  "label": "Potion x5"
+ },
+ "i_super_potion": {
+  "type": "item",
+  "item": "cobblemon:super_potion",
+  "count": 5,
+  "cost": 200,
+  "label": "Super Potion x5"
+ },
+ "i_hyper_potion": {
+  "type": "item",
+  "item": "cobblemon:hyper_potion",
+  "count": 5,
+  "cost": 350,
+  "label": "Hyper Potion x5"
+ },
+ "i_max_potion": {
+  "type": "item",
+  "item": "cobblemon:max_potion",
+  "count": 3,
+  "cost": 450,
+  "label": "Max Potion x3"
+ },
+ "i_full_restore": {
+  "type": "item",
+  "item": "cobblemon:full_restore",
+  "count": 3,
+  "cost": 600,
+  "label": "Full Restore x3"
+ },
+ "i_revive": {
+  "type": "item",
+  "item": "cobblemon:revive",
+  "count": 3,
+  "cost": 500,
+  "label": "Revive x3"
+ },
+ "i_max_revive": {
+  "type": "item",
+  "item": "cobblemon:max_revive",
+  "count": 2,
+  "cost": 800,
+  "label": "Max Revive x2"
+ },
+ "i_leftovers": {
+  "type": "item",
+  "item": "cobblemon:leftovers",
+  "count": 1,
+  "cost": 600,
+  "label": "Leftovers"
+ },
+ "i_life_orb": {
+  "type": "item",
+  "item": "cobblemon:life_orb",
+  "count": 1,
+  "cost": 800,
+  "label": "Life Orb"
+ },
+ "i_choice_band": {
+  "type": "item",
+  "item": "cobblemon:choice_band",
+  "count": 1,
+  "cost": 800,
+  "label": "Choice Band"
+ },
+ "i_choice_specs": {
+  "type": "item",
+  "item": "cobblemon:choice_specs",
+  "count": 1,
+  "cost": 800,
+  "label": "Choice Specs"
+ },
+ "i_choice_scarf": {
+  "type": "item",
+  "item": "cobblemon:choice_scarf",
+  "count": 1,
+  "cost": 800,
+  "label": "Choice Scarf"
+ },
+ "i_assault_vest": {
+  "type": "item",
+  "item": "cobblemon:assault_vest",
+  "count": 1,
+  "cost": 700,
+  "label": "Assault Vest"
+ },
+ "i_focus_sash": {
+  "type": "item",
+  "item": "cobblemon:focus_sash",
+  "count": 1,
+  "cost": 500,
+  "label": "Focus Sash"
+ },
+ "i_rocky_helmet": {
+  "type": "item",
+  "item": "cobblemon:rocky_helmet",
+  "count": 1,
+  "cost": 400,
+  "label": "Rocky Helmet"
+ },
+ "i_expert_belt": {
+  "type": "item",
+  "item": "cobblemon:expert_belt",
+  "count": 1,
+  "cost": 500,
+  "label": "Expert Belt"
+ },
+ "i_eviolite": {
+  "type": "item",
+  "item": "cobblemon:eviolite",
+  "count": 1,
+  "cost": 500,
+  "label": "Eviolite"
+ },
+ "i_wise_glasses": {
+  "type": "item",
+  "item": "cobblemon:wise_glasses",
+  "count": 1,
+  "cost": 500,
+  "label": "Wise Glasses"
+ },
+ "t_hp_up": {
+  "type": "item",
+  "item": "cobblemon:hp_up",
+  "count": 1,
+  "cost": 150,
+  "label": "HP Up"
+ },
+ "t_protein": {
+  "type": "item",
+  "item": "cobblemon:protein",
+  "count": 1,
+  "cost": 150,
+  "label": "Protein"
+ },
+ "t_iron": {
+  "type": "item",
+  "item": "cobblemon:iron",
+  "count": 1,
+  "cost": 150,
+  "label": "Iron"
+ },
+ "t_calcium": {
+  "type": "item",
+  "item": "cobblemon:calcium",
+  "count": 1,
+  "cost": 150,
+  "label": "Calcium"
+ },
+ "t_zinc": {
+  "type": "item",
+  "item": "cobblemon:zinc",
+  "count": 1,
+  "cost": 150,
+  "label": "Zinc"
+ },
+ "t_carbos": {
+  "type": "item",
+  "item": "cobblemon:carbos",
+  "count": 1,
+  "cost": 150,
+  "label": "Carbos"
+ },
+ "t_rare_candy": {
+  "type": "item",
+  "item": "cobblemon:rare_candy",
+  "count": 5,
+  "cost": 400,
+  "label": "Rare Candy x5"
+ },
+ "t_exp_candy_xl": {
+  "type": "item",
+  "item": "cobblemon:exp_candy_xl",
+  "count": 1,
+  "cost": 300,
+  "label": "Exp. Candy XL"
+ },
+ "t_pp_up": {
+  "type": "item",
+  "item": "cobblemon:pp_up",
+  "count": 3,
+  "cost": 200,
+  "label": "PP Up x3"
+ },
+ "t_pp_max": {
+  "type": "item",
+  "item": "cobblemon:pp_max",
+  "count": 1,
+  "cost": 400,
+  "label": "PP Max"
+ },
+ "t_ability_capsule": {
+  "type": "item",
+  "item": "cobblemon:ability_capsule",
+  "count": 1,
+  "cost": 600,
+  "label": "Ability Capsule"
+ },
+ "t_ability_patch": {
+  "type": "item",
+  "item": "cobblemon:ability_patch",
+  "count": 1,
+  "cost": 1500,
+  "label": "Ability Patch"
+ },
+ "s_lvl1": {
+  "type": "edit",
+  "slot": 1,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 1 → Nv.50"
+ },
+ "s_lvl2": {
+  "type": "edit",
+  "slot": 2,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 2 → Nv.50"
+ },
+ "s_lvl3": {
+  "type": "edit",
+  "slot": 3,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 3 → Nv.50"
+ },
+ "s_lvl4": {
+  "type": "edit",
+  "slot": 4,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 4 → Nv.50"
+ },
+ "s_lvl5": {
+  "type": "edit",
+  "slot": 5,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 5 → Nv.50"
+ },
+ "s_lvl6": {
+  "type": "edit",
+  "slot": 6,
+  "props": "level=50",
+  "cost": 0,
+  "label": "Slot 6 → Nv.50"
+ },
+ "s_nat_adamant": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=adamant",
+  "cost": 300,
+  "label": "Natureza Adamant (slot 1)"
+ },
+ "s_nat_jolly": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=jolly",
+  "cost": 300,
+  "label": "Natureza Jolly (slot 1)"
+ },
+ "s_nat_modest": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=modest",
+  "cost": 300,
+  "label": "Natureza Modest (slot 1)"
+ },
+ "s_nat_timid": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=timid",
+  "cost": 300,
+  "label": "Natureza Timid (slot 1)"
+ },
+ "s_nat_bold": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=bold",
+  "cost": 300,
+  "label": "Natureza Bold (slot 1)"
+ },
+ "s_nat_calm": {
+  "type": "edit",
+  "slot": 1,
+  "props": "nature=calm",
+  "cost": 300,
+  "label": "Natureza Calm (slot 1)"
+ },
+ "s_heal": {
+  "type": "heal"
+ },
+ "s_reward": {
+  "type": "reward"
+ },
+ "s_reroll": {
+  "type": "reroll"
+ }
+}

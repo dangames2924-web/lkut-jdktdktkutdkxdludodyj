@@ -1,0 +1,3082 @@
+[
+ {
+  "species": "venusaur",
+  "name": "Venusaur",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 1
+ },
+ {
+  "species": "charizard",
+  "name": "Charizard",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 1
+ },
+ {
+  "species": "blastoise",
+  "name": "Blastoise",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 1
+ },
+ {
+  "species": "butterfree",
+  "name": "Butterfree",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "beedrill",
+  "name": "Beedrill",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "pidgeot",
+  "name": "Pidgeot",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "raticate",
+  "name": "Raticate",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "fearow",
+  "name": "Fearow",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "arbok",
+  "name": "Arbok",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "raichu",
+  "name": "Raichu",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "sandslash",
+  "name": "Sandslash",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "nidoqueen",
+  "name": "Nidoqueen",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "nidoking",
+  "name": "Nidoking",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "clefable",
+  "name": "Clefable",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "ninetales",
+  "name": "Ninetales",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "wigglytuff",
+  "name": "Wigglytuff",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "vileplume",
+  "name": "Vileplume",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "parasect",
+  "name": "Parasect",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "venomoth",
+  "name": "Venomoth",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "dugtrio",
+  "name": "Dugtrio",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "persian",
+  "name": "Persian",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "golduck",
+  "name": "Golduck",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "primeape",
+  "name": "Primeape",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "arcanine",
+  "name": "Arcanine",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "poliwrath",
+  "name": "Poliwrath",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "alakazam",
+  "name": "Alakazam",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 1
+ },
+ {
+  "species": "machamp",
+  "name": "Machamp",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "victreebel",
+  "name": "Victreebel",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "tentacruel",
+  "name": "Tentacruel",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "golem",
+  "name": "Golem",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "rapidash",
+  "name": "Rapidash",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "slowbro",
+  "name": "Slowbro",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "dodrio",
+  "name": "Dodrio",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "dewgong",
+  "name": "Dewgong",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "muk",
+  "name": "Muk",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "cloyster",
+  "name": "Cloyster",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "gengar",
+  "name": "Gengar",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 1
+ },
+ {
+  "species": "hypno",
+  "name": "Hypno",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "kingler",
+  "name": "Kingler",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "electrode",
+  "name": "Electrode",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "exeggutor",
+  "name": "Exeggutor",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "marowak",
+  "name": "Marowak",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "hitmonlee",
+  "name": "Hitmonlee",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "hitmonchan",
+  "name": "Hitmonchan",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "weezing",
+  "name": "Weezing",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "kangaskhan",
+  "name": "Kangaskhan",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "seaking",
+  "name": "Seaking",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "starmie",
+  "name": "Starmie",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "jynx",
+  "name": "Jynx",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "pinsir",
+  "name": "Pinsir",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "tauros",
+  "name": "Tauros",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "gyarados",
+  "name": "Gyarados",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 1
+ },
+ {
+  "species": "lapras",
+  "name": "Lapras",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "ditto",
+  "name": "Ditto",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "vaporeon",
+  "name": "Vaporeon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "jolteon",
+  "name": "Jolteon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "flareon",
+  "name": "Flareon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "omastar",
+  "name": "Omastar",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "kabutops",
+  "name": "Kabutops",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 1
+ },
+ {
+  "species": "aerodactyl",
+  "name": "Aerodactyl",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 1
+ },
+ {
+  "species": "snorlax",
+  "name": "Snorlax",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 1
+ },
+ {
+  "species": "dragonite",
+  "name": "Dragonite",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 1
+ },
+ {
+  "species": "meganium",
+  "name": "Meganium",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "typhlosion",
+  "name": "Typhlosion",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "feraligatr",
+  "name": "Feraligatr",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "furret",
+  "name": "Furret",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "noctowl",
+  "name": "Noctowl",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "ledian",
+  "name": "Ledian",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "ariados",
+  "name": "Ariados",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "crobat",
+  "name": "Crobat",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "lanturn",
+  "name": "Lanturn",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "ampharos",
+  "name": "Ampharos",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "azumarill",
+  "name": "Azumarill",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "sudowoodo",
+  "name": "Sudowoodo",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "politoed",
+  "name": "Politoed",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "jumpluff",
+  "name": "Jumpluff",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "sunflora",
+  "name": "Sunflora",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "quagsire",
+  "name": "Quagsire",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "espeon",
+  "name": "Espeon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "umbreon",
+  "name": "Umbreon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "slowking",
+  "name": "Slowking",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "wobbuffet",
+  "name": "Wobbuffet",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "forretress",
+  "name": "Forretress",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "steelix",
+  "name": "Steelix",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "granbull",
+  "name": "Granbull",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "scizor",
+  "name": "Scizor",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 2
+ },
+ {
+  "species": "shuckle",
+  "name": "Shuckle",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "heracross",
+  "name": "Heracross",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 2
+ },
+ {
+  "species": "magcargo",
+  "name": "Magcargo",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "corsola",
+  "name": "Corsola",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "octillery",
+  "name": "Octillery",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "delibird",
+  "name": "Delibird",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "mantine",
+  "name": "Mantine",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "skarmory",
+  "name": "Skarmory",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "houndoom",
+  "name": "Houndoom",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "kingdra",
+  "name": "Kingdra",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "donphan",
+  "name": "Donphan",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "smeargle",
+  "name": "Smeargle",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "hitmontop",
+  "name": "Hitmontop",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 2
+ },
+ {
+  "species": "blissey",
+  "name": "Blissey",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 2
+ },
+ {
+  "species": "miltank",
+  "name": "Miltank",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 2
+ },
+ {
+  "species": "tyranitar",
+  "name": "Tyranitar",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 2
+ },
+ {
+  "species": "sceptile",
+  "name": "Sceptile",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 3
+ },
+ {
+  "species": "blaziken",
+  "name": "Blaziken",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 3
+ },
+ {
+  "species": "swampert",
+  "name": "Swampert",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 3
+ },
+ {
+  "species": "mightyena",
+  "name": "Mightyena",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "linoone",
+  "name": "Linoone",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "beautifly",
+  "name": "Beautifly",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "dustox",
+  "name": "Dustox",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "ludicolo",
+  "name": "Ludicolo",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "shiftry",
+  "name": "Shiftry",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "swellow",
+  "name": "Swellow",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "pelipper",
+  "name": "Pelipper",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "gardevoir",
+  "name": "Gardevoir",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 3
+ },
+ {
+  "species": "masquerain",
+  "name": "Masquerain",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "breloom",
+  "name": "Breloom",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "slaking",
+  "name": "Slaking",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "ninjask",
+  "name": "Ninjask",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "shedinja",
+  "name": "Shedinja",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "exploud",
+  "name": "Exploud",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "hariyama",
+  "name": "Hariyama",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "delcatty",
+  "name": "Delcatty",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "sableye",
+  "name": "Sableye",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "mawile",
+  "name": "Mawile",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "aggron",
+  "name": "Aggron",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "medicham",
+  "name": "Medicham",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "manectric",
+  "name": "Manectric",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "plusle",
+  "name": "Plusle",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "minun",
+  "name": "Minun",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "volbeat",
+  "name": "Volbeat",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "illumise",
+  "name": "Illumise",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "swalot",
+  "name": "Swalot",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "sharpedo",
+  "name": "Sharpedo",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "wailord",
+  "name": "Wailord",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "camerupt",
+  "name": "Camerupt",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "torkoal",
+  "name": "Torkoal",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "grumpig",
+  "name": "Grumpig",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "spinda",
+  "name": "Spinda",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "flygon",
+  "name": "Flygon",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 3
+ },
+ {
+  "species": "cacturne",
+  "name": "Cacturne",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "altaria",
+  "name": "Altaria",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "zangoose",
+  "name": "Zangoose",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "seviper",
+  "name": "Seviper",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "lunatone",
+  "name": "Lunatone",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "solrock",
+  "name": "Solrock",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "whiscash",
+  "name": "Whiscash",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "crawdaunt",
+  "name": "Crawdaunt",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "claydol",
+  "name": "Claydol",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "cradily",
+  "name": "Cradily",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "armaldo",
+  "name": "Armaldo",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "milotic",
+  "name": "Milotic",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "castform",
+  "name": "Castform",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "kecleon",
+  "name": "Kecleon",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "banette",
+  "name": "Banette",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "tropius",
+  "name": "Tropius",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "chimecho",
+  "name": "Chimecho",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "absol",
+  "name": "Absol",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "glalie",
+  "name": "Glalie",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 3
+ },
+ {
+  "species": "walrein",
+  "name": "Walrein",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "huntail",
+  "name": "Huntail",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "gorebyss",
+  "name": "Gorebyss",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "relicanth",
+  "name": "Relicanth",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "luvdisc",
+  "name": "Luvdisc",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 3
+ },
+ {
+  "species": "salamence",
+  "name": "Salamence",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 3
+ },
+ {
+  "species": "metagross",
+  "name": "Metagross",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 3
+ },
+ {
+  "species": "torterra",
+  "name": "Torterra",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "infernape",
+  "name": "Infernape",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "empoleon",
+  "name": "Empoleon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "staraptor",
+  "name": "Staraptor",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "bibarel",
+  "name": "Bibarel",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "kricketune",
+  "name": "Kricketune",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "luxray",
+  "name": "Luxray",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "roserade",
+  "name": "Roserade",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "rampardos",
+  "name": "Rampardos",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "bastiodon",
+  "name": "Bastiodon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "vespiquen",
+  "name": "Vespiquen",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "pachirisu",
+  "name": "Pachirisu",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "floatzel",
+  "name": "Floatzel",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "cherrim",
+  "name": "Cherrim",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "gastrodon",
+  "name": "Gastrodon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "ambipom",
+  "name": "Ambipom",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "drifblim",
+  "name": "Drifblim",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "lopunny",
+  "name": "Lopunny",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "mismagius",
+  "name": "Mismagius",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "honchkrow",
+  "name": "Honchkrow",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "purugly",
+  "name": "Purugly",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "skuntank",
+  "name": "Skuntank",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "bronzong",
+  "name": "Bronzong",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "spiritomb",
+  "name": "Spiritomb",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "garchomp",
+  "name": "Garchomp",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 4
+ },
+ {
+  "species": "lucario",
+  "name": "Lucario",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "hippowdon",
+  "name": "Hippowdon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "drapion",
+  "name": "Drapion",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "toxicroak",
+  "name": "Toxicroak",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "carnivine",
+  "name": "Carnivine",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "lumineon",
+  "name": "Lumineon",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 4
+ },
+ {
+  "species": "abomasnow",
+  "name": "Abomasnow",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "weavile",
+  "name": "Weavile",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "magnezone",
+  "name": "Magnezone",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "lickilicky",
+  "name": "Lickilicky",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "rhyperior",
+  "name": "Rhyperior",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "tangrowth",
+  "name": "Tangrowth",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "electivire",
+  "name": "Electivire",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "magmortar",
+  "name": "Magmortar",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "togekiss",
+  "name": "Togekiss",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "yanmega",
+  "name": "Yanmega",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "leafeon",
+  "name": "Leafeon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "glaceon",
+  "name": "Glaceon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "gliscor",
+  "name": "Gliscor",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "mamoswine",
+  "name": "Mamoswine",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "porygonz",
+  "name": "Porygon-Z",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "gallade",
+  "name": "Gallade",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 4
+ },
+ {
+  "species": "probopass",
+  "name": "Probopass",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "dusknoir",
+  "name": "Dusknoir",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "froslass",
+  "name": "Froslass",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "rotom",
+  "name": "Rotom",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 4
+ },
+ {
+  "species": "serperior",
+  "name": "Serperior",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "emboar",
+  "name": "Emboar",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "samurott",
+  "name": "Samurott",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "watchog",
+  "name": "Watchog",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "stoutland",
+  "name": "Stoutland",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "liepard",
+  "name": "Liepard",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "simisage",
+  "name": "Simisage",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "simisear",
+  "name": "Simisear",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "simipour",
+  "name": "Simipour",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "musharna",
+  "name": "Musharna",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "unfezant",
+  "name": "Unfezant",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "zebstrika",
+  "name": "Zebstrika",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "gigalith",
+  "name": "Gigalith",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "swoobat",
+  "name": "Swoobat",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "excadrill",
+  "name": "Excadrill",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 5
+ },
+ {
+  "species": "conkeldurr",
+  "name": "Conkeldurr",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 5
+ },
+ {
+  "species": "seismitoad",
+  "name": "Seismitoad",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "throh",
+  "name": "Throh",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "sawk",
+  "name": "Sawk",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "leavanny",
+  "name": "Leavanny",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "scolipede",
+  "name": "Scolipede",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "whimsicott",
+  "name": "Whimsicott",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "lilligant",
+  "name": "Lilligant",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "basculin",
+  "name": "Basculin",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "krookodile",
+  "name": "Krookodile",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "darmanitan",
+  "name": "Darmanitan",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "maractus",
+  "name": "Maractus",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "crustle",
+  "name": "Crustle",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "scrafty",
+  "name": "Scrafty",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "sigilyph",
+  "name": "Sigilyph",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "cofagrigus",
+  "name": "Cofagrigus",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "carracosta",
+  "name": "Carracosta",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "archeops",
+  "name": "Archeops",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "garbodor",
+  "name": "Garbodor",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "zoroark",
+  "name": "Zoroark",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 5
+ },
+ {
+  "species": "cinccino",
+  "name": "Cinccino",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "gothitelle",
+  "name": "Gothitelle",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "reuniclus",
+  "name": "Reuniclus",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "swanna",
+  "name": "Swanna",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "vanilluxe",
+  "name": "Vanilluxe",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "sawsbuck",
+  "name": "Sawsbuck",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "emolga",
+  "name": "Emolga",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "escavalier",
+  "name": "Escavalier",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "amoonguss",
+  "name": "Amoonguss",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "jellicent",
+  "name": "Jellicent",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "alomomola",
+  "name": "Alomomola",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "galvantula",
+  "name": "Galvantula",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "ferrothorn",
+  "name": "Ferrothorn",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 5
+ },
+ {
+  "species": "klinklang",
+  "name": "Klinklang",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "eelektross",
+  "name": "Eelektross",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "beheeyem",
+  "name": "Beheeyem",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "chandelure",
+  "name": "Chandelure",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 5
+ },
+ {
+  "species": "haxorus",
+  "name": "Haxorus",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "beartic",
+  "name": "Beartic",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "cryogonal",
+  "name": "Cryogonal",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "accelgor",
+  "name": "Accelgor",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "stunfisk",
+  "name": "Stunfisk",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "mienshao",
+  "name": "Mienshao",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "druddigon",
+  "name": "Druddigon",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "golurk",
+  "name": "Golurk",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "bisharp",
+  "name": "Bisharp",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 5
+ },
+ {
+  "species": "bouffalant",
+  "name": "Bouffalant",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "braviary",
+  "name": "Braviary",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "mandibuzz",
+  "name": "Mandibuzz",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 5
+ },
+ {
+  "species": "heatmor",
+  "name": "Heatmor",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "durant",
+  "name": "Durant",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "hydreigon",
+  "name": "Hydreigon",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 5
+ },
+ {
+  "species": "volcarona",
+  "name": "Volcarona",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 5
+ },
+ {
+  "species": "audino",
+  "name": "Audino",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 5
+ },
+ {
+  "species": "chesnaught",
+  "name": "Chesnaught",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "delphox",
+  "name": "Delphox",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "greninja",
+  "name": "Greninja",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 6
+ },
+ {
+  "species": "diggersby",
+  "name": "Diggersby",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "talonflame",
+  "name": "Talonflame",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "vivillon",
+  "name": "Vivillon",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "pyroar",
+  "name": "Pyroar",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "florges",
+  "name": "Florges",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "gogoat",
+  "name": "Gogoat",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "pangoro",
+  "name": "Pangoro",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "furfrou",
+  "name": "Furfrou",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "meowstic",
+  "name": "Meowstic",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "aegislash",
+  "name": "Aegislash",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 6
+ },
+ {
+  "species": "aromatisse",
+  "name": "Aromatisse",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "slurpuff",
+  "name": "Slurpuff",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "malamar",
+  "name": "Malamar",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "barbaracle",
+  "name": "Barbaracle",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "dragalge",
+  "name": "Dragalge",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "clawitzer",
+  "name": "Clawitzer",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "heliolisk",
+  "name": "Heliolisk",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "tyrantrum",
+  "name": "Tyrantrum",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "aurorus",
+  "name": "Aurorus",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "sylveon",
+  "name": "Sylveon",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 6
+ },
+ {
+  "species": "hawlucha",
+  "name": "Hawlucha",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "dedenne",
+  "name": "Dedenne",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "carbink",
+  "name": "Carbink",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "goodra",
+  "name": "Goodra",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 6
+ },
+ {
+  "species": "klefki",
+  "name": "Klefki",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "trevenant",
+  "name": "Trevenant",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "gourgeist",
+  "name": "Gourgeist",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 6
+ },
+ {
+  "species": "avalugg",
+  "name": "Avalugg",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "noivern",
+  "name": "Noivern",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 6
+ },
+ {
+  "species": "decidueye",
+  "name": "Decidueye",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "incineroar",
+  "name": "Incineroar",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 7
+ },
+ {
+  "species": "primarina",
+  "name": "Primarina",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 7
+ },
+ {
+  "species": "toucannon",
+  "name": "Toucannon",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "gumshoos",
+  "name": "Gumshoos",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "vikavolt",
+  "name": "Vikavolt",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "crabominable",
+  "name": "Crabominable",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "oricorio",
+  "name": "Oricorio",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "ribombee",
+  "name": "Ribombee",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "lycanroc",
+  "name": "Lycanroc",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "wishiwashi",
+  "name": "Wishiwashi",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "toxapex",
+  "name": "Toxapex",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 7
+ },
+ {
+  "species": "mudsdale",
+  "name": "Mudsdale",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "araquanid",
+  "name": "Araquanid",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "lurantis",
+  "name": "Lurantis",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "shiinotic",
+  "name": "Shiinotic",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "salazzle",
+  "name": "Salazzle",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "bewear",
+  "name": "Bewear",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "tsareena",
+  "name": "Tsareena",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "comfey",
+  "name": "Comfey",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "oranguru",
+  "name": "Oranguru",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "passimian",
+  "name": "Passimian",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "golisopod",
+  "name": "Golisopod",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "palossand",
+  "name": "Palossand",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "pyukumuku",
+  "name": "Pyukumuku",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "minior",
+  "name": "Minior",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "komala",
+  "name": "Komala",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "turtonator",
+  "name": "Turtonator",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "togedemaru",
+  "name": "Togedemaru",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "mimikyu",
+  "name": "Mimikyu",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 7
+ },
+ {
+  "species": "bruxish",
+  "name": "Bruxish",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "drampa",
+  "name": "Drampa",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 7
+ },
+ {
+  "species": "dhelmise",
+  "name": "Dhelmise",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 7
+ },
+ {
+  "species": "kommoo",
+  "name": "Kommo-o",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 7
+ },
+ {
+  "species": "rillaboom",
+  "name": "Rillaboom",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 8
+ },
+ {
+  "species": "cinderace",
+  "name": "Cinderace",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 8
+ },
+ {
+  "species": "inteleon",
+  "name": "Inteleon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "greedent",
+  "name": "Greedent",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "corviknight",
+  "name": "Corviknight",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 8
+ },
+ {
+  "species": "orbeetle",
+  "name": "Orbeetle",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "thievul",
+  "name": "Thievul",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "eldegoss",
+  "name": "Eldegoss",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "dubwool",
+  "name": "Dubwool",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "drednaw",
+  "name": "Drednaw",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "coalossal",
+  "name": "Coalossal",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "flapple",
+  "name": "Flapple",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "appletun",
+  "name": "Appletun",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "sandaconda",
+  "name": "Sandaconda",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "barraskewda",
+  "name": "Barraskewda",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "toxtricity",
+  "name": "Toxtricity",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "centiskorch",
+  "name": "Centiskorch",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "grapploct",
+  "name": "Grapploct",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "polteageist",
+  "name": "Polteageist",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "hatterene",
+  "name": "Hatterene",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 8
+ },
+ {
+  "species": "grimmsnarl",
+  "name": "Grimmsnarl",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 8
+ },
+ {
+  "species": "obstagoon",
+  "name": "Obstagoon",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "perrserker",
+  "name": "Perrserker",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "cursola",
+  "name": "Cursola",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "runerigus",
+  "name": "Runerigus",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "alcremie",
+  "name": "Alcremie",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "falinks",
+  "name": "Falinks",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "pincurchin",
+  "name": "Pincurchin",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "frosmoth",
+  "name": "Frosmoth",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "stonjourner",
+  "name": "Stonjourner",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "eiscue",
+  "name": "Eiscue",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "indeedee",
+  "name": "Indeedee",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "morpeko",
+  "name": "Morpeko",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 8
+ },
+ {
+  "species": "copperajah",
+  "name": "Copperajah",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 8
+ },
+ {
+  "species": "dragapult",
+  "name": "Dragapult",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 8
+ },
+ {
+  "species": "meowscarada",
+  "name": "Meowscarada",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "skeledirge",
+  "name": "Skeledirge",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "quaquaval",
+  "name": "Quaquaval",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "maushold",
+  "name": "Maushold",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 9
+ },
+ {
+  "species": "garganacl",
+  "name": "Garganacl",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "armarouge",
+  "name": "Armarouge",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "ceruledge",
+  "name": "Ceruledge",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "bellibolt",
+  "name": "Bellibolt",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 9
+ },
+ {
+  "species": "scovillain",
+  "name": "Scovillain",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "espathra",
+  "name": "Espathra",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "tinkaton",
+  "name": "Tinkaton",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "palafin",
+  "name": "Palafin",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "orthworm",
+  "name": "Orthworm",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 9
+ },
+ {
+  "species": "glimmora",
+  "name": "Glimmora",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "farigiraf",
+  "name": "Farigiraf",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "kingambit",
+  "name": "Kingambit",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "tatsugiri",
+  "name": "Tatsugiri",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 9
+ },
+ {
+  "species": "annihilape",
+  "name": "Annihilape",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "clodsire",
+  "name": "Clodsire",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "dudunsparce",
+  "name": "Dudunsparce",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "cetitan",
+  "name": "Cetitan",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "veluza",
+  "name": "Veluza",
+  "cost": 600,
+  "ball": "poke_ball",
+  "gen": 9
+ },
+ {
+  "species": "dondozo",
+  "name": "Dondozo",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "grafaiai",
+  "name": "Grafaiai",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "brambleghast",
+  "name": "Brambleghast",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "toedscruel",
+  "name": "Toedscruel",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "klawf",
+  "name": "Klawf",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "lokix",
+  "name": "Lokix",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "pawmot",
+  "name": "Pawmot",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "wugtrio",
+  "name": "Wugtrio",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "bombirdier",
+  "name": "Bombirdier",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "revavroom",
+  "name": "Revavroom",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "cyclizar",
+  "name": "Cyclizar",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "flamigo",
+  "name": "Flamigo",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "houndstone",
+  "name": "Houndstone",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "baxcalibur",
+  "name": "Baxcalibur",
+  "cost": 1500,
+  "ball": "master_ball",
+  "gen": 9
+ },
+ {
+  "species": "gholdengo",
+  "name": "Gholdengo",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "arboliva",
+  "name": "Arboliva",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "rabsca",
+  "name": "Rabsca",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "squawkabilly",
+  "name": "Squawkabilly",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "mabosstiff",
+  "name": "Mabosstiff",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "oinkologne",
+  "name": "Oinkologne",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "spidops",
+  "name": "Spidops",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "kilowattrel",
+  "name": "Kilowattrel",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "dachsbun",
+  "name": "Dachsbun",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "archaludon",
+  "name": "Archaludon",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "hydrapple",
+  "name": "Hydrapple",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "sinistcha",
+  "name": "Sinistcha",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "wyrdeer",
+  "name": "Wyrdeer",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "kleavor",
+  "name": "Kleavor",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "ursaluna",
+  "name": "Ursaluna",
+  "cost": 1200,
+  "ball": "ultra_ball",
+  "gen": 9
+ },
+ {
+  "species": "basculegion",
+  "name": "Basculegion",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "sneasler",
+  "name": "Sneasler",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ },
+ {
+  "species": "overqwil",
+  "name": "Overqwil",
+  "cost": 800,
+  "ball": "great_ball",
+  "gen": 9
+ }
+]
